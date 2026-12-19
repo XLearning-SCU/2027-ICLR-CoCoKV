@@ -1,5 +1,16 @@
 # CoCoKV
 
+
+This repository contains the code for the ICLR 2027 paper:
+
+**CoCoKV: Consensus- and Completeness-Aware KV Cache Compression for LLM Inference**
+
+<p align="center">
+  <img src="figure 1.png" width="90%">
+</p>
+
+<!-- <img src="figure 2.png" width="70%"> -->
+
 Run the commands below from the directory containing `run_longbench.py`. Edit the arguments in the corresponding shell script to change an experiment.
 
 ## Setup
@@ -14,6 +25,7 @@ python3 -m pip install flash-attn==2.8.3 --no-build-isolation
 
 Place [LongBench](https://github.com/Zefan-Cai/PyramidKV/tree/ffac1607dadba931c909aa6ec423d12d84623be8/data/LongBench) JSONL files in `data/LongBench/` 
 
+We sincerely thank [PyramidKV](https://github.com/Zefan-Cai/PyramidKV) for their excellent open-source implementation.
 
 
 ## LongBench
