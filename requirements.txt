@@ -1,0 +1,14 @@
+transformers==4.44.2
+torch==2.5.1
+accelerate
+numpy
+tqdm
+sentencepiece
+protobuf
+rouge
+rouge-score
+fuzzywuzzy
+python-Levenshtein
+pandas
+seaborn
+matplotlib
