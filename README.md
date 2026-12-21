@@ -54,3 +54,17 @@ For a full run, set `model_path`, `save_dir`, `max_capacity_prompts` and `--case
 Omit `--dataset` to run all tasks. Use `--max_num_examples N` with `--sample_method topk` for the first N examples or `--sample_method random --seed 42` for a random subset. Keep `--eval_batch_size 1`. To override the per-task generation limit, pass `--max_new_tokens N`. Each evaluation writes `results.csv` under `<save_dir>/<lowercase_model_name>_<budget>/`. Save a copy before evaluating another case at the same budget.
 
 
+
+## Needle-in-a-Haystack
+
+Check that `data/PaulGrahamEssays/` contains nonempty `.txt` files before launching. The context reader keeps looping until it has enough text.
+
+```bash
+bash run_neddle.sh
+mkdir -p results_needle/img
+python3 scripts/scripts_needle/visualize.py
+```
+
+In [run_neddle.sh](run_neddle.sh), change `--s_len`, `--e_len` and `--step` to select context lengths. The supplied values `1000`, `8001` and `100` test 1,000 through 8,000 tokens. Set `document_depth_percent_intervals` in [run_needle_in_haystack.py](run_needle_in_haystack.py) to change the number of depths (10 by default). Use a new `TAG` for a new run. Set `FOLDER_PATH` in the visualization script to the matching `results_needle/results/<model_version>/` directory, including the trailing slash.
+
+
