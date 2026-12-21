@@ -20,5 +20,5 @@ python3 run_needle_in_haystack.py \
   --diversity_weight 0.5 \
   --value_norm 0 \
   --consensus_ratio 0.4 \
-  --span_k 1 \
+  --span_k 5 \
   --model_version LlaMA3_${METHOD}_${MAX_CAPACITY_PROMPT}_${TAG}_1
